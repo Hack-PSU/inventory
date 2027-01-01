@@ -8212,9 +8212,9 @@ react-dom@^19.0.0:
     scheduler "^0.28.0"
 
 react-hook-form@^7.60.0:
-  version "7.88.0"
-  resolved "https://registry.yarnpkg.com/react-hook-form/-/react-hook-form-7.88.0.tgz#887e669339ff940a5a5cd1d0d00055954d05c2a9"
-  integrity sha512-QRaLOWhX93YCnMiRfnOFRSwWXZNt8qhm2JTZwypoDvKpSffTJHmpzMXt8U6PV5UThvL3IiiLDUWe2nHMtz6Mmw==
+  version "7.95.0"
+  resolved "https://registry.yarnpkg.com/react-hook-form/-/react-hook-form-7.95.0.tgz#42a5c754b67bf82feef1ba50ab8c8cced46205b5"
+  integrity sha512-IAEz5JKqMNIyQqKdfLA2JyFaexohidRfV20u2V0alO8UJ54j1KecIoe6BhAeyoVcbk2aWW9E65gktkerRmDeXg==
 
 react-is@^16.13.1, react-is@^16.7.0:
   version "16.13.1"
