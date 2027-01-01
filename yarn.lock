@@ -2767,24 +2767,12 @@
     fflate "^0.4.8"
     preact "^10.29.3"
 
-"@posthog/core@^1.54.2":
-  version "1.55.0"
-  resolved "https://registry.yarnpkg.com/@posthog/core/-/core-1.55.0.tgz#8b97b38fb9f970664b4a1893aed834eed8a1a8d2"
-  integrity sha512-x+0FR+uHsK3uJeofd5X4S2YS7hjaWkzkPN0X1GROHm9SvKw2RJ91kfQ7gT1bPtFwZSHNiRtteB7fX/xEMRN0IQ==
-  dependencies:
-    "@posthog/types" "^1.412.2"
-
-"@posthog/core@^1.75.0":
+"@posthog/core@^1.68.0", "@posthog/core@^1.75.0":
   version "1.75.0"
   resolved "https://registry.yarnpkg.com/@posthog/core/-/core-1.75.0.tgz#99cc3d69009f1434489662db8bf2ae81422f76ae"
   integrity sha512-bzw4kgaUHmWqNvnJ01YD/mhxh+O75+D0uau+qV/0VoDFDD/RzUNDra2sHOqePqwuf/d/i5n1JEoaYZ6VtIBN3w==
   dependencies:
     "@posthog/types" "^1.430.2"
-
-"@posthog/types@^1.412.2":
-  version "1.412.2"
-  resolved "https://registry.yarnpkg.com/@posthog/types/-/types-1.412.2.tgz#5148fdc9f9b54e02b57141baae4f7fa09ea57520"
-  integrity sha512-taxTh8o6n7ZVlC8qBypZvF+6w7/18yNkS9XDiGCbutGTKqIljfzYi/7pumgwN3mcnl/n0e9A+JhF05+nLd4Xaw==
 
 "@posthog/types@^1.430.2", "@posthog/types@^1.430.3":
   version "1.430.3"
@@ -8113,11 +8101,11 @@ posthog-js@^1.257.0:
     web-vitals-soft-navs "npm:web-vitals@6.2.1"
 
 posthog-node@^5.5.1:
-  version "5.52.4"
-  resolved "https://registry.yarnpkg.com/posthog-node/-/posthog-node-5.52.4.tgz#98adef77df5c434fc197af23200888a818163138"
-  integrity sha512-P3p4OouGQfw/ouv+Px4gcVWLNwYsFB4JPyksYmxv7QRX4niwp1/C9XjQSUyl0nt+KoQnK14zFDfONHWVthwKDA==
+  version "5.74.0"
+  resolved "https://registry.yarnpkg.com/posthog-node/-/posthog-node-5.74.0.tgz#b11722e1275eb7f532bea7f79863c13c09d0f3e8"
+  integrity sha512-lAnGzPVobruQ7rZe45kzcXKZAcCK3J+1dMNS3WOOdx9mnM4ECRc2WRxBdS1ncBO/h/vDtHIEmcuIr/LUxxze5w==
   dependencies:
-    "@posthog/core" "^1.54.2"
+    "@posthog/core" "^1.68.0"
 
 preact@^10.29.3:
   version "10.29.8"
